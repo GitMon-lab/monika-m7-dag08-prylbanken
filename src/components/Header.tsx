@@ -17,7 +17,8 @@ export default function Header({ antalFavoriter }: HeaderProps) {
                 {/* UPPGIFT: byt de två <a> mot NavLink från "react-router":
             <NavLink to="/" end>Start</NavLink> och <NavLink to="/om-oss">Om oss</NavLink> */}
                 {/* <a href="/">Start</a>*/}
-                {/* <a href="/om-oss">Om oss</a>*/}
+                {/* <a href="/om-oss">Om oss</a> nu refreshas inte sidan när man trycker på länken */}
+
                 <NavLink to="/" end>
                     Start
                 </NavLink>
