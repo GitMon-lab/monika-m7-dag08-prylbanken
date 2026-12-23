@@ -1,5 +1,5 @@
 // Dag 8 · Detaljsida. :id i adressen hämtar vi med useParams. Det är alltid TEXT, så vi gör om det till tal.
-// UPPGIFT:
+// UPPGIFT:KOA
 //   1. const { id } = useParams<{ id: string }>();  (import { Link, useParams } from "react-router")
 //   2. const pryl = prylar.find((p) => p.id === Number(id));
 //
